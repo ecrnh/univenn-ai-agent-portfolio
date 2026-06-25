@@ -1,0 +1,9 @@
+[project]
+name = "company-agent-os"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=3.0.3",
+]
