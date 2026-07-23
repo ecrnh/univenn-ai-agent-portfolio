@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Generated local data
+company-agent-os/data/
+
+# Backup files
+*_backup.py
+*.bak
+
+# macOS
+.DS_Store

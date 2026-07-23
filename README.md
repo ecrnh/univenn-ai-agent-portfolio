@@ -1,68 +1,68 @@
-# Univenn AI Agent Portfolio
+# AI Agent Portfolio
 
-A portfolio repository focused on agentic AI systems, internal automation, human validation loops, and AI product features.
+A collection of personal projects exploring AI agents, workflow automation, and AI-powered software systems.
 
-This project was built specifically to demonstrate how an AI-native company can move from manual workflows to autonomous digital employees.
+The purpose of this repository is to experiment with autonomous AI systems, intelligent workflows, and practical AI applications while learning modern AI engineering concepts.
 
 ## Why This Exists
 
-Modern AI teams do not need more chatbots. They need systems that can:
+As AI capabilities continue to evolve, software is moving beyond simple chat interfaces toward autonomous systems that can observe, reason, make decisions, and interact with other tools.
 
-- monitor data
-- detect anomalies
-- make decisions
-- call tools
-- request human validation
-- execute approved actions
-- report what happened
-
-This repository explores that operating model through two practical projects.
+This repository explores those ideas through practical, hands-on projects focused on AI agents and workflow automation.
 
 ## Projects
 
-### 1. Company Agent OS
+### 1. Company Agent OS *(Ongoing)*
 
-An internal AI operations system that monitors company/product metrics, detects anomalies, generates decision reports, and creates human approval requests before taking action.
+An ongoing personal project exploring how AI agents can monitor business metrics, analyze operational health, and automate workflows using Python, FastAPI, LLMs, and n8n.
 
 Core concepts:
 
-- autonomous monitoring
+- AI agents
+- business monitoring
 - anomaly detection
-- decision reports
-- human approval loop
+- AI-assisted decision making
 - workflow automation
+- human approval workflows
 - n8n orchestration
-- Python agent logic
+- Python backend
 
-### 2. AI Feature Evaluation System
+---
 
-A prototype system for building and evaluating AI-powered app features such as onboarding, content generation, personalization, and creative brief generation.
+### 2. AI Feature Evaluation System *(Planned)*
+
+A project focused on experimenting with AI-powered product features and evaluation workflows, including prompt engineering, structured outputs, and feature validation.
 
 Core concepts:
 
-- prompt pipelines
-- AI feature workflows
-- output scoring
-- evaluation criteria
-- A/B testing mindset
-- model/provider abstraction
+- prompt engineering
+- AI feature evaluation
+- structured outputs
+- workflow design
+- experimentation
+- model abstraction
+
+---
 
 ## Tech Stack
 
 - Python
+- FastAPI
 - n8n
 - Docker
 - SQLite
-- Streamlit
+- Git
 - GitHub
-- Markdown reports
+- Markdown
 
-## Design Principle
+---
 
-The goal is not to build a chatbot.
+## Design Philosophy
 
-The goal is to design digital employees: systems that run continuously, make decisions, use tools, and bring humans in only for validation.
+Rather than building standalone AI chatbots, these projects explore how AI can become part of larger software systems by observing data, making decisions, interacting with external tools, and supporting human workflows.
+
+---
 
 ## Status
 
-Currently in active development.
+🚧 This portfolio is actively evolving as I continue learning AI engineering, workflow automation, and agent-based systems.

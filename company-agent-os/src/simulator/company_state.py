@@ -9,7 +9,12 @@ class CompanyState:
     churn_rate: float = 0.04
     trial_conversion: float = 0.18
     cac: float = 4.8
+
+    active_users: int = 1800
+    payment_failures: int = 3
+
     crashes: int = 10
+
     active_incident: str | None = None
     updated_at: str = datetime.now().isoformat()
 
